@@ -38,6 +38,13 @@ table, click a line, type something else and save. "Find text" searches every li
 (over 320,000 in English) so you can find what you saw on screen and jump straight to it. The game
 ships 13 languages and Palmtree tells you which one each file is in.
 
+**Installs mods.** Mods come as `.palm` files. Double-click one and Palmtree shows you what's in
+it: who made it, what it does, and every line it changes. Click Install and it's in. Uninstall
+puts back exactly what that mod changed and nothing else, so your own edits and other mods stay.
+If two mods change the same line, Palmtree tells you before you install. You can also turn your
+own changes into a `.palm` to share, with a name, a description and an icon. For now a mod can
+change text; more kinds of files will follow.
+
 ## How editing works, and the catch
 
 GTA VI checks a signature on each archive's table of contents when it loads it. Only Rockstar can
@@ -71,7 +78,8 @@ stands:
 | Replace textures | Not yet |
 | Model viewer and export to Blender | Not yet |
 | Audio | Not yet |
-| Mod packages and a mods folder | Not yet |
+| Mod packages | Yes, `.palm` (text for now), with uninstall |
+| Mods folder for add-on cars and maps | Not yet |
 
 Those are next, roughly in that order.
 
@@ -104,6 +112,9 @@ it.
 
 Palmtree is free. If it saves you time, you can buy me a coffee on
 [Ko-fi](https://ko-fi.com/cpks_).
+
+Come hang out on the [Discord](https://discord.gg/VCs5WdDtUX) for help, mods and other GTA VI
+stuff.
 
 Found a bug or want something added? Open an issue here.
 
