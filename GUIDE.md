@@ -1,7 +1,6 @@
 # The Palmtree guide
 
-Everything Palmtree can do, step by step. You don't need to know anything about modding to follow it: each
-part starts with the basics, and the tips at the end of each part are for people who want to go further.
+How to use everything in Palmtree. Each part covers the basics first, with tips for modders at the end.
 
 **Contents**
 1. [Words you'll see](#1-words-youll-see)
