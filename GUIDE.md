@@ -2,6 +2,9 @@
 
 How to use everything in Palmtree. Each part covers the basics first, with tips for modders at the end.
 
+Questions or problems? Ask on the [Discord](https://discord.gg/VCs5WdDtUX). Like Palmtree? Support it on
+[Ko-fi](https://ko-fi.com/cpks_).
+
 **Contents**
 1. [Words you'll see](#1-words-youll-see)
 2. [Install and first start](#2-install-and-first-start)
@@ -10,13 +13,15 @@ How to use everything in Palmtree. Each part covers the basics first, with tips 
 5. [Extracting files](#5-extracting-files)
 6. [Textures: view, save and replace](#6-textures-view-save-and-replace)
 7. [3D models: view and export to Blender](#7-3d-models-view-and-export-to-blender)
-8. [Changing the game's text](#8-changing-the-games-text)
-9. [Undoing changes](#9-undoing-changes)
-10. [Mods: install, uninstall and make your own](#10-mods-install-uninstall-and-make-your-own)
-11. [When the game updates](#11-when-the-game-updates)
-12. [Settings and updates](#12-settings-and-updates)
-13. [Keyboard shortcuts](#13-keyboard-shortcuts)
-14. [Problems and fixes](#14-problems-and-fixes)
+8. [The world map](#8-the-world-map)
+9. [The 3D world](#9-the-3d-world)
+10. [Changing the game's text](#10-changing-the-games-text)
+11. [Undoing changes](#11-undoing-changes)
+12. [Mods: install, uninstall and make your own](#12-mods-install-uninstall-and-make-your-own)
+13. [When the game updates](#13-when-the-game-updates)
+14. [Settings and updates](#14-settings-and-updates)
+15. [Keyboard shortcuts](#15-keyboard-shortcuts)
+16. [Problems and fixes](#16-problems-and-fixes)
 
 ---
 
@@ -59,6 +64,7 @@ The home screen shows your game and a list of tasks:
 - **Browse game files**: open the archives and look around. Start here.
 - **Extract an archive**: pick an `.rpf` and copy every file in it to a folder.
 - **Change the game's text**: search every line the game shows and change it.
+- **World map**: see everything the game places, from above or in 3D.
 - **Real file names**: shows how many names Palmtree knows. Click it to look again.
 - **Mods**: install, uninstall and make mods.
 - **Light or dark**: choose how Palmtree looks.
@@ -74,7 +80,7 @@ Click **Browse game files**. Palmtree works like Windows Explorer:
 - **Back**, **Forward** and **Up** work as in Explorer (also Alt+Left, Alt+Right and Backspace).
 - The **path bar** at the top shows where you are. Click any part of it to jump back there.
 - **Search**: press **Ctrl+F** and type part of a name. It searches the whole archive you're in, folders
-  included.
+  included. **Ctrl+Shift+F** searches every archive in the game at once.
 - **Click** a file to preview it on the right: text tables as readable lines, text files as text, anything
   else as raw bytes. Textures and models get a button to open their viewer.
 - **Right-click** a file for its options: extract it, copy its name, or open it in a viewer.
@@ -160,7 +166,98 @@ In Blender: **File → Import → glTF 2.0 (.glb/.gltf)** and pick the file.
 >   that Palmtree reads using data from VODKA, if VODKA is installed next to your game. Without it, those few
 >   models export without color.
 
-## 8. Changing the game's text
+## 8. The world map
+
+On the home screen click **World map** (or find it in the menus). It shows every object the game places,
+seen from above, colored by how detailed it is.
+
+- **Drag** to move, **scroll** or **+** / **-** to zoom, **Whole map** to see everything.
+- **Show** on the left turns each kind on or off: **Full detail**, **Standalone**, **Low detail** and
+  **Lower detail** (the simple stand-ins the game draws far away).
+- **Click** anything to see what it is on the right: its model, where it is, and which map file places it.
+  From there you can open the model, find it in the files, or press **See it in 3D**.
+- **Find a model or map file**: type part of a name in the box at the top to list every match and jump to
+  it.
+- **Interiors** lists every interior the game defines (see [the 3D world](#9-the-3d-world)).
+- **3D world** opens the same spot in 3D.
+
+## 9. The 3D world
+
+Open it with **3D world** on the world map, or **See it in 3D** on any object. You see the game's real
+models, textures and terrain, with stand-ins out to the horizon, just as the game builds the map.
+
+### Moving around
+
+Pick a **Camera** under **View** on the left:
+
+- **Fly**: **W A S D** to move, **Q** / **E** for down and up, hold **Shift** to go fast, **drag** to look,
+  **scroll** to set your speed.
+- **Orbit**: drag to turn around the middle, scroll to move in and out. Good for looking at one object.
+- **Top-down map**: looks straight down with north up, as map makers check a layout.
+
+In any mode, **F** (or **Look at the selected object**) brings the selected object into view. Type a
+position, a marker name or a model name in the box at the top right to go straight there. The camera's
+position shows in the bottom corner; click it to copy it.
+
+### Time of day and weather
+
+- Drag the **Time of day** slider, or tick **Let time pass** and pick how fast. **Right-drag sets the time**
+  lets you drag the sun across the sky in the view.
+- **Weather** lists the game's own weather types (Sunny, Rain, Thunderstorm, Fog and more), then every weather
+  that actually plays in the game, grouped by season, plus mission weathers. Sky, sunlight, fog, clouds and
+  rain follow the game's own settings for each hour.
+- **Area** switches between the game's **Countryside** and **City** settings.
+- **Clouds**, **Clouds move with the wind** and **Rain** turn each part on or off.
+
+### What's shown
+
+- **Show**: **Full detail** objects, **Standalone** ones, and the far-away **Stand-ins**.
+- **Collisions**: **Show collisions** draws what the player and cars bump into, out to the **Range** you set.
+  **Hide the models** shows only collisions.
+- **Interiors**: **Show interiors**, **Show entity sets** (the optional parts of an interior, like a shop's
+  stock) and **Show rooms and portals**. **Every interior…** opens a list of all of them, placed in the map
+  or not, so you can open any one on its own.
+- **Game content**: turn each content pack on or off, or pick **Content up to** a pack to see the map as it
+  was at that point.
+- **Draw distance**, **Field of view**, **Textures** (and their detail), **Wireframe** and **Haze in the
+  distance** change how much you see and how it looks.
+- **Render** colors the world by detail level or content pack, or shows normals, vertex colors or texture
+  coordinates, with a key underneath.
+
+### Finding out what something is
+
+**Click** an object. The right side shows its model, position, rotation, scale, detail level, the map file
+that places it and the content pack it comes from, with buttons to open the model, find it in the files,
+copy its position or go to it. The **Select** list on the toolbar picks what a click selects: the object, its
+stand-in, one part of the model, the whole map file, or a collision.
+
+### Editing the map
+
+1. Pick a tool on the toolbar: **Select** (1), **Move** (2), **Rotate** (3) or **Scale** (4).
+2. Drag the colored handles in the view, or type exact numbers on the right. **World axes** and the grid
+   list change how moving and turning snap. **Ground** (or **G**) rests the object on the surface under it.
+3. **Ctrl+C** / **Ctrl+V** copy and paste objects, **Delete** removes one, and **Add…** places any model.
+   A new object takes the slot of one you deleted from the same map file.
+4. **Undo** and **Redo** (Ctrl+Z, Ctrl+Y) step through your edits. **History** lists every step so you can
+   jump straight to one.
+5. Press **Save to game** to write the edits into the game's map files. **Copy changes** copies every edited
+   placement as text, and **Revert all** puts everything back where the game had it.
+
+Saved edits show up in **Changes**, where you can undo them like any other change.
+
+### Markers
+
+Right-click in the view to drop a marker, or use **Add here** and **Add the selected object** under
+**Markers**. Each game install keeps its own markers. Click one in the list to go there. **As text…** shows
+them as `x, y, z, name` lines you can copy, paste or change. **Show markers** draws pins in the view.
+
+> **Tips for modders**
+> - Use **Content up to** and the **Render → content pack** colors to see which pack adds or changes a
+>   place.
+> - **Every interior… → Only ones not placed** lists interiors the game defines but never puts on the map.
+> - Close the game before saving map edits.
+
+## 10. Changing the game's text
 
 ### Finding a line
 
@@ -186,7 +283,7 @@ like é or emoji take more than one byte, and the counter takes care of that for
 > - Keep special codes (like `~` markers or `{0}`) in place: the game fills them in with buttons, names or
 >   numbers.
 
-## 9. Undoing changes
+## 11. Undoing changes
 
 Every change Palmtree makes (text, textures, installed mods) is recorded, together with a copy of the
 original bytes.
@@ -198,7 +295,7 @@ Open **Changes** (on the toolbar, or the button that shows after each change) to
 
 Undo puts back exactly what the game had, byte for byte.
 
-## 10. Mods: install, uninstall and make your own
+## 12. Mods: install, uninstall and make your own
 
 Palmtree mods are `.ptmod` files. Older `.palm` mods still open and install too.
 
@@ -227,7 +324,7 @@ Share that file. Anyone with Palmtree can install it with a double-click and rem
 > **Tip for modders:** a `.ptmod` stores your changes, not whole game files, so mods stay small and don't
 > include Rockstar's files.
 
-## 11. When the game updates
+## 13. When the game updates
 
 When GTA VI is updated or its files are repaired, Palmtree notices the next time you open it:
 
@@ -237,7 +334,7 @@ When GTA VI is updated or its files are repaired, Palmtree notices the next time
   still saved, and **Put them back** applies them again. **Not now** leaves the game as it is. You can put
   them back later.
 
-## 12. Settings and updates
+## 14. Settings and updates
 
 Open **Settings** for:
 - **Light or dark**, or follow Windows.
@@ -248,7 +345,7 @@ Open **Settings** for:
 Palmtree checks for updates when it starts. When there's a new version, a card shows what's new. Press
 **Update now**, or **Later** to be asked next time.
 
-## 13. Keyboard shortcuts
+## 15. Keyboard shortcuts
 
 **File browser**
 
@@ -257,7 +354,8 @@ Palmtree checks for updates when it starts. When there's a new version, a card s
 | Enter | Open the selected file or folder |
 | Backspace | Up one level |
 | Alt+Left / Alt+Right | Back / Forward |
-| Ctrl+F | Search |
+| Ctrl+F | Search this archive |
+| Ctrl+Shift+F | Search the whole game |
 | Ctrl+A | Select everything |
 | Up / Down, Home / End | Move the selection |
 | F5 | Refresh |
@@ -267,7 +365,24 @@ Palmtree checks for updates when it starts. When there's a new version, a card s
 
 **Model viewer:** drag turns, right-drag or Shift+drag moves, scroll zooms, double-click resets, Esc goes back.
 
-## 14. Problems and fixes
+**3D world**
+
+| Key | Does |
+| --- | --- |
+| W A S D / arrows | Move |
+| Q / E | Down / up |
+| Shift | Go fast |
+| Drag | Look around |
+| Scroll | Set speed (Fly), move in and out (Orbit), zoom (Top-down map) |
+| F | Look at the selected object |
+| 1 / 2 / 3 / 4 | Select / Move / Rotate / Scale |
+| G | Snap to ground |
+| Ctrl+C / Ctrl+V | Copy / paste objects |
+| Delete | Delete the selected object |
+| Ctrl+Z / Ctrl+Y | Undo / redo |
+| Right-click | Drop a marker |
+
+## 16. Problems and fixes
 
 **Palmtree didn't find my game.** Click **Add a game folder…** and pick the folder that holds the game
 (the one with the `game` folder or the game's `.exe` in it).
@@ -290,4 +405,8 @@ everyone.
 
 **Windows blocks the installer.** Click **More info**, then **Run anyway**.
 
-Still stuck? Ask on the [Discord](https://discord.gg/VCs5WdDtUX) or open an issue.
+**The 3D world is slow.** Lower the **Draw distance**, set **Textures** to **Low detail**, or turn off
+**Stand-ins** and **Collisions**.
+
+Still stuck? Ask on the [Discord](https://discord.gg/VCs5WdDtUX) or open an issue. Palmtree is free; if it
+helps you, you can support it on [Ko-fi](https://ko-fi.com/cpks_).
